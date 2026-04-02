@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <h1>Rock • Paper • Scissors</h1>
+        <p class="subtitle">Play against AI with multiple difficulty levels</p>
+      </header>
+
+      <section class="controls card">
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty" aria-label="Select difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+
+        <button id="resetBtn" class="ghost">Reset Score</button>
+      </section>
+
+      <section class="arena card">
+        <div class="players">
+          <div class="player-col">
+            <h2>You</h2>
+            <div id="playerChoice" class="choice-display">❔</div>
+          </div>
+
+          <div class="versus-wrap">
+            <div id="versus" class="versus">VS</div>
+            <p id="resultText" class="result-text">Choose your move</p>
+          </div>
+
+          <div class="player-col">
+            <h2>AI</h2>
+            <div id="aiChoice" class="choice-display">❔</div>
+          </div>
+        </div>
+
+        <div class="move-buttons" role="group" aria-label="Choose your move">
+          <button class="move" data-move="rock" aria-label="Rock">
+            ✊ Rock
+          </button>
+          <button class="move" data-move="paper" aria-label="Paper">
+            ✋ Paper
+          </button>
+          <button class="move" data-move="scissors" aria-label="Scissors">
+            ✌️ Scissors
+          </button>
+        </div>
+      </section>
+
+      <section class="scoreboard card">
+        <h2>Score</h2>
+        <div class="score-grid">
+          <div>
+            <span>You</span>
+            <strong id="playerScore">0</strong>
+          </div>
+          <div>
+            <span>AI</span>
+            <strong id="aiScore">0</strong>
+          </div>
+          <div>
+            <span>Draws</span>
+            <strong id="drawScore">0</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
